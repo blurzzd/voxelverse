@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+src-tauri/target/
+
+# Local caches & temp directories
+.cargo-home/
+.npm-cache/
+.tmp/
+webview2-runtime/
+
+# Binaries, installers & archives (never commit executables)
+*.exe
+*.msi
+*.dll
+*.pdb
+*.cab
+*.zip
+*.log

@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: transparent !important;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+/* Custom subtle scrollbars inside Settings Studio */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.34);
+}
+
+/* Spinning vinyl animation for Compact Pill mode */
+@keyframes vv-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vv-spin-vinyl {
+  animation: vv-spin-slow 12s linear infinite;
+}
+
+.vv-spin-paused {
+  animation-play-state: paused;
+}
+
+/* Ambient drifting orbs for Full-Screen Visualizer */
+@keyframes vv-drift-a {
+  0%, 100% {
+    transform: translate3d(-8%, -6%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(10%, 8%, 0) scale(1.14);
+  }
+}
+
+@keyframes vv-drift-b {
+  0%, 100% {
+    transform: translate3d(8%, 10%, 0) scale(1.08);
+  }
+  50% {
+    transform: translate3d(-10%, -8%, 0) scale(0.95);
+  }
+}
+
+.vv-orb-a {
+  animation: vv-drift-a 16s ease-in-out infinite;
+}
+
+.vv-orb-b {
+  animation: vv-drift-b 20s ease-in-out infinite;
+}
+
+/* Range input styling for Customization Studio */
+input[type="range"].vv-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.12);
+  height: 5px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"].vv-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.75);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].vv-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+/* Lightweight GPU-only live miniature preview keyframes for Effects Library */
+@keyframes vv-p-float {
+  0%, 100% { transform: translateY(2px); }
+  50% { transform: translateY(-3px); }
+}
+@keyframes vv-p-pulse {
+  0%, 100% { transform: scale(0.95); opacity: 0.85; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+@keyframes vv-p-ship {
+  0% { transform: translate3d(0, 4px, -45px); opacity: 0.35; }
+  55% { transform: translate3d(0, 0, 14px); opacity: 1; }
+  100% { transform: translate3d(0, -4px, -45px); opacity: 0.35; }
+}
+@keyframes vv-p-mosaic {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(0, -3px) scale(1.06); }
+}
+@keyframes vv-p-warp {
+  0%, 100% { transform: scaleX(1.38) skewX(-16deg); opacity: 0.55; }
+  45%, 65% { transform: scaleX(1) skewX(0deg); opacity: 1; }
+}
+@keyframes vv-p-torque {
+  0%, 100% { transform: rotateY(-34deg); }
+  50% { transform: rotateY(34deg); }
+}
+@keyframes vv-p-slant {
+  0%, 100% { transform: skewX(-14deg) translateX(-4px); }
+  50% { transform: skewX(-14deg) translateX(5px); }
+}
+@keyframes vv-p-recoil {
+  0%, 100% { transform: translateY(0) scale(1); }
+  35% { transform: translateY(-5px) scale(1.08, 0.92); }
+  60% { transform: translateY(2px) scale(0.95, 1.06); }
+}
+@keyframes vv-p-rush {
+  0% { transform: translateX(-12px) skewX(-18deg); opacity: 0.4; }
+  50% { transform: translateX(0) skewX(-8deg); opacity: 1; }
+  100% { transform: translateX(12px) skewX(-18deg); opacity: 0.4; }
+}
+@keyframes vv-p-elastic {
+  0%, 100% { transform: scale(1, 1); }
+  40% { transform: scale(1.26, 0.78); }
+  70% { transform: scale(0.88, 1.15); }
+}
+@keyframes vv-p-flex {
+  0%, 100% { transform: skewX(-10deg) scaleY(1.06); }
+  50% { transform: skewX(10deg) scaleY(0.94); }
+}
+@keyframes vv-p-scatter {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(0, -4px); }
+}
+@keyframes vv-p-stomp {
+  0%, 70%, 100% { transform: scale(1); }
+  20% { transform: scale(1.28); }
+  35% { transform: scale(0.94); }
+}
+@keyframes vv-p-hinge {
+  0%, 100% { transform: rotateX(0deg); }
+  50% { transform: rotateX(-52deg); }
+}
+@keyframes vv-p-portal {
+  0%, 100% { transform: scale(0.92) rotate(0deg); }
+  50% { transform: scale(1.08) rotate(180deg); }
+}
+@keyframes vv-p-karaoke {
+  0%, 100% { background-position: 100% 0; }
+  50% { background-position: 0% 0; }
+}
+@keyframes vv-p-type {
+  0%, 100% { clip-path: inset(0 70% 0 0); }
+  60%, 85% { clip-path: inset(0 0% 0 0); }
+}
+
+.vv-prev-float { animation: vv-p-float 2.4s ease-in-out infinite; }
+.vv-prev-pulse { animation: vv-p-pulse 2.2s ease-in-out infinite; }
+.vv-prev-ship { animation: vv-p-ship 2.6s ease-in-out infinite; }
+.vv-prev-mosaic { animation: vv-p-mosaic 2.0s ease-in-out infinite; }
+.vv-prev-warp { animation: vv-p-warp 2.2s ease-in-out infinite; }
+.vv-prev-torque { animation: vv-p-torque 2.6s ease-in-out infinite; }
+.vv-prev-slant { animation: vv-p-slant 2.2s ease-in-out infinite; }
+.vv-prev-recoil { animation: vv-p-recoil 1.9s ease-in-out infinite; }
+.vv-prev-rush { animation: vv-p-rush 1.7s ease-in-out infinite; }
+.vv-prev-elastic { animation: vv-p-elastic 2.0s ease-in-out infinite; }
+.vv-prev-flex { animation: vv-p-flex 2.2s ease-in-out infinite; }
+.vv-prev-scatter { animation: vv-p-scatter 1.8s ease-in-out infinite; }
+.vv-prev-stomp { animation: vv-p-stomp 1.6s ease-out infinite; }
+.vv-prev-hinge { transform-origin: 50% 0%; animation: vv-p-hinge 2.4s ease-in-out infinite; }
+.vv-prev-portal { animation: vv-p-portal 4s linear infinite; }
+.vv-prev-type { animation: vv-p-type 2.6s ease-in-out infinite; }
+.vv-prev-karaoke {
+  background: linear-gradient(90deg, var(--vv-accent, #38bdf8) 50%, rgba(255, 255, 255, 0.35) 50%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: vv-p-karaoke 2.4s ease-in-out infinite;
+}
+.vv-prev-silver {
+  animation: vv-p-pulse 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vv-prev-float, .vv-prev-pulse, .vv-prev-ship, .vv-prev-mosaic,
+  .vv-prev-warp, .vv-prev-torque, .vv-prev-slant, .vv-prev-recoil,
+  .vv-prev-rush, .vv-prev-elastic, .vv-prev-flex, .vv-prev-scatter,
+  .vv-prev-stomp, .vv-prev-hinge, .vv-prev-portal, .vv-prev-type,
+  .vv-prev-karaoke, .vv-prev-silver {
+    animation: none !important;
+  }
+}
