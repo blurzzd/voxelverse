@@ -128,7 +128,22 @@ export type AdvancedAnimationStyle =
   | "origami-flip"
   | "pixel-arcade"
   | "kaleidoscope"
-  | "spotlight-stage";
+  | "spotlight-stage"
+  | "hype-cut"
+  | "tunnel-echo"
+  | "whip-focus"
+  | "warp-jade"
+  | "ship-violet"
+  | "reel-magenta"
+  | "fisheye-gold"
+  | "rush-cyan"
+  | "torque-lime"
+  | "flex-blue"
+  | "recoil-red"
+  | "stomp-orange"
+  | "iris-yellow"
+  | "clippings-orchid"
+  | "typeset-green";
 
 export type AnimationStyle = ClassicAnimationStyle | AdvancedAnimationStyle;
 

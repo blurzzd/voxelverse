@@ -590,6 +590,204 @@ export const EffectMiniPreview: React.FC<EffectMiniPreviewProps> = React.memo(
             <span className="text-[10px] text-white/25">dim</span>
           </div>
         );
+      case "hype-cut":
+        return (
+          <div
+            className={`${commonWrap} flex-col gap-0`}
+            style={{
+              background:
+                "radial-gradient(ellipse at center, #0a0705 55%, rgba(217,146,32,0.35) 100%)",
+            }}
+          >
+            <span className="text-[8px] font-black tracking-tight text-amber-400 leading-none">
+              to life
+            </span>
+            <span
+              className="text-sm font-black tracking-tighter leading-none vv-prev-stomp"
+              style={{ color: "#ff2e12" }}
+            >
+              HYPE CUT
+            </span>
+          </div>
+        );
+      case "tunnel-echo":
+        return (
+          <div
+            className={`${commonWrap} flex-col gap-0`}
+            style={{
+              background:
+                "radial-gradient(ellipse at center, #0d0a12 50%, rgba(159,130,196,0.34) 100%)",
+              fontFamily: '"Playfair Display", serif',
+            }}
+          >
+            <span className="text-[7px] font-black text-purple-200/60 leading-none">look in</span>
+            <span className="relative text-sm font-black text-purple-300 leading-none vv-prev-pulse">
+              <span className="absolute inset-0 -translate-y-1 scale-90 opacity-35 blur-[0.5px]">
+                TUNNEL
+              </span>
+              TUNNEL
+            </span>
+          </div>
+        );
+      case "whip-focus":
+        return (
+          <div className={`${commonWrap} flex-col gap-0.5`}>
+            <span className="text-[7px] font-semibold text-emerald-200/70 -translate-x-2 leading-none">
+              look
+            </span>
+            <span
+              className="px-2 py-0.5 rounded-[3px] text-[11px] font-extrabold text-white leading-none vv-prev-pulse"
+              style={{ backgroundColor: "#9e8d4b" }}
+            >
+              WHIP
+            </span>
+            <span className="text-[7px] font-semibold italic text-emerald-200/75 translate-x-2 leading-none">
+              focus
+            </span>
+          </div>
+        );
+      case "warp-jade":
+        return (
+          <div
+            className={commonWrap}
+            style={{
+              background:
+                "radial-gradient(circle at 15% 85%, rgba(37,206,149,0.38), transparent 55%), radial-gradient(circle at 85% 15%, rgba(201,142,184,0.38), transparent 55%), #090d0c",
+            }}
+          >
+            <span
+              className="px-2.5 py-1 rounded-[3px] text-xs font-extrabold tracking-tight text-slate-950 vv-prev-warp"
+              style={{ backgroundColor: "#25ce95" }}
+            >
+              JADE
+            </span>
+          </div>
+        );
+      case "ship-violet":
+        return (
+          <div
+            className={`${commonWrap} flex-col gap-0`}
+            style={{ background: "radial-gradient(ellipse, #0c0914 45%, rgba(164,114,214,0.4) 100%)" }}
+          >
+            <span className="text-[7px] text-yellow-200/70 -translate-x-2 leading-none">been</span>
+            <span className="text-xs font-extrabold text-purple-300 leading-none">VIOLET</span>
+            <span className="text-[7px] italic text-yellow-200/75 translate-x-2 leading-none">you</span>
+          </div>
+        );
+      case "reel-magenta":
+        return (
+          <div
+            className={`${commonWrap} flex-col gap-0 leading-none`}
+            style={{ background: "radial-gradient(ellipse, #11070e 45%, rgba(218,72,158,0.45) 100%)" }}
+          >
+            <span className="text-[7px] text-white/60">been</span>
+            <span className="text-xs font-extrabold text-white">REEL</span>
+            <span className="text-[7px] text-white/60">back</span>
+          </div>
+        );
+      case "fisheye-gold":
+        return (
+          <div
+            className={`${commonWrap} flex-col gap-0`}
+            style={{ background: "radial-gradient(ellipse, #120d06 45%, rgba(186,138,72,0.45) 100%)" }}
+          >
+            <span className="text-[8px] font-bold text-amber-400/80 leading-none">been</span>
+            <span className="text-sm font-black text-amber-100 leading-none vv-prev-pulse">GOLD</span>
+          </div>
+        );
+      case "rush-cyan":
+        return (
+          <div
+            className={`${commonWrap} flex-col gap-0`}
+            style={{ background: "radial-gradient(ellipse, #071014 45%, rgba(62,162,186,0.45) 100%)" }}
+          >
+            <span className="text-[8px] font-bold text-pink-300 leading-none">And</span>
+            <span className="text-xs font-extrabold text-cyan-50 leading-none vv-prev-rush">RUSH</span>
+          </div>
+        );
+      case "torque-lime":
+        return (
+          <div
+            className={commonWrap}
+            style={{ background: "radial-gradient(ellipse, #0d1208 45%, rgba(164,212,62,0.42) 100%)" }}
+          >
+            <span
+              className="text-xs font-black -rotate-6 vv-prev-torque"
+              style={{ color: "#b8f244", textShadow: "-2px -2px 0 #6366f1" }}
+            >
+              TORQUE
+            </span>
+          </div>
+        );
+      case "flex-blue":
+        return (
+          <div
+            className={`${commonWrap} gap-1`}
+            style={{ background: "radial-gradient(ellipse, #070c16 45%, rgba(76,114,186,0.48) 100%)" }}
+          >
+            <span className="text-[11px] font-bold text-white">And</span>
+            <span className="text-[11px] font-extrabold text-indigo-400">FLEX</span>
+          </div>
+        );
+      case "recoil-red":
+        return (
+          <div
+            className={commonWrap}
+            style={{ background: "radial-gradient(ellipse, #14080a 45%, rgba(196,74,92,0.48) 100%)" }}
+          >
+            <span className="text-sm font-black vv-prev-recoil" style={{ color: "#ff636b" }}>
+              RECOIL
+            </span>
+          </div>
+        );
+      case "stomp-orange":
+        return (
+          <div
+            className={`${commonWrap} flex-col gap-0`}
+            style={{ background: "radial-gradient(ellipse, #140a06 45%, rgba(196,98,52,0.48) 100%)" }}
+          >
+            <span className="text-xs font-black -rotate-6 leading-none vv-prev-stomp" style={{ color: "#f25d29" }}>
+              STOMP
+            </span>
+            <span className="text-[9px] font-bold rotate-6 text-amber-100/80 leading-none">back</span>
+          </div>
+        );
+      case "iris-yellow":
+        return (
+          <div
+            className={commonWrap}
+            style={{ background: "radial-gradient(ellipse, #101106 45%, rgba(206,212,42,0.42) 100%)" }}
+          >
+            <div className="w-10 h-10 rounded-full border-2 border-white/30 flex items-center justify-center">
+              <span className="text-[10px] font-black" style={{ color: "#d8e62e" }}>
+                IRIS
+              </span>
+            </div>
+          </div>
+        );
+      case "clippings-orchid":
+        return (
+          <div className={`${commonWrap} bg-neutral-200/90`}>
+            <span
+              className="px-1.5 py-0.5 text-[10px] font-extrabold text-neutral-950 rounded-[2px]"
+              style={{ backgroundColor: "#e838d8" }}
+            >
+              ORCHID
+            </span>
+          </div>
+        );
+      case "typeset-green":
+        return (
+          <div
+            className={commonWrap}
+            style={{ background: "radial-gradient(ellipse, #0a0f0a 45%, rgba(102,134,102,0.48) 100%)" }}
+          >
+            <span className="relative text-xs font-extrabold">
+              <span className="px-1 rounded-[2px] bg-[#8db887] text-slate-950">TYPE</span>
+              <span className="text-white">set</span>
+            </span>
+          </div>
+        );
       default:
         return (
           <div className={commonWrap}>

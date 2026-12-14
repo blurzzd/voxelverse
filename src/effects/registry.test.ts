@@ -3,10 +3,10 @@ import { ADVANCED_EFFECT_IDS, EFFECT_REGISTRY, getEffectMeta, isAdvancedEffect }
 import { DEFAULT_EFFECT_PARAMS } from "../types";
 
 describe("VoxelVerse 31 Advanced Effects Registry", () => {
-  it("registers all 4 classic effects and all 46 advanced effects (50 total)", () => {
-    expect(EFFECT_REGISTRY).toHaveLength(50);
+  it("registers all 4 classic effects and all 61 advanced effects (65 total)", () => {
+    expect(EFFECT_REGISTRY).toHaveLength(65);
     const ids = new Set(EFFECT_REGISTRY.map((e) => e.id));
-    expect(ids.size).toBe(50);
+    expect(ids.size).toBe(65);
 
     const classic = EFFECT_REGISTRY.filter((e) => e.category === "classic");
     const cinematic = EFFECT_REGISTRY.filter((e) => e.category === "cinematic");
@@ -15,11 +15,11 @@ describe("VoxelVerse 31 Advanced Effects Registry", () => {
     const advanced = EFFECT_REGISTRY.filter((e) => e.category === "advanced");
 
     expect(classic).toHaveLength(4);
-    expect(cinematic).toHaveLength(12);
-    expect(expressive).toHaveLength(13);
-    expect(geometric).toHaveLength(11);
-    expect(advanced).toHaveLength(10);
-    expect(ADVANCED_EFFECT_IDS.size).toBe(46);
+    expect(cinematic).toHaveLength(18);
+    expect(expressive).toHaveLength(16);
+    expect(geometric).toHaveLength(13);
+    expect(advanced).toHaveLength(14);
+    expect(ADVANCED_EFFECT_IDS.size).toBe(61);
   });
 
   it("preserves all 4 classic effects as non-advanced defaults", () => {
@@ -32,7 +32,7 @@ describe("VoxelVerse 31 Advanced Effects Registry", () => {
   it("defines valid parameter keys and descriptions for every new effect", () => {
     const validParamKeys = new Set(Object.keys(DEFAULT_EFFECT_PARAMS));
     const newEffects = EFFECT_REGISTRY.filter((e) => e.isNew);
-    expect(newEffects).toHaveLength(46);
+    expect(newEffects).toHaveLength(61);
 
     for (const effect of newEffects) {
       expect(isAdvancedEffect(effect.id)).toBe(true);
